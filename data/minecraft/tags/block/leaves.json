@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "sky_orchards:dirt_leaves",
+    "sky_orchards:petrified_leaves",
+    "sky_orchards:clay_leaves",
+    "sky_orchards:gravel_leaves",
+    "sky_orchards:sand_leaves",
+    "sky_orchards:coal_leaves",
+    "sky_orchards:copper_leaves",
+    "sky_orchards:iron_leaves",
+    "sky_orchards:gold_leaves",
+    "sky_orchards:diamond_leaves"
+  ]
+}

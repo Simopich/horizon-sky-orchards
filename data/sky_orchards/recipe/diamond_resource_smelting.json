@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "sky_orchards:diamond_amber",
+  "result": {
+    "id": "minecraft:diamond",
+    "count": 1
+  },
+  "experience": 1.5,
+  "cookingtime": 200
+}

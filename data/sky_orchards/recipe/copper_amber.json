@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ARA",
+    "RRR",
+    "ARA"
+  ],
+  "key": {
+    "A": "sky_orchards:copper_acorn",
+    "R": "sky_orchards:copper_resin"
+  },
+  "result": {
+    "id": "sky_orchards:copper_amber",
+    "count": 1
+  }
+}

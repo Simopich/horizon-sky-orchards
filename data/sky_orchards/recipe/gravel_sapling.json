@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "BSB",
+    " B "
+  ],
+  "key": {
+    "B": "sky_orchards:petrified_amber",
+    "S": "sky_orchards:petrified_sapling"
+  },
+  "result": {
+    "id": "sky_orchards:gravel_sapling",
+    "count": 1
+  }
+}

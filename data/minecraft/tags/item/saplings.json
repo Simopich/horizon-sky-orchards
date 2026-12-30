@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "sky_orchards:dirt_sapling",
+    "sky_orchards:petrified_sapling",
+    "sky_orchards:clay_sapling",
+    "sky_orchards:gravel_sapling",
+    "sky_orchards:sand_sapling",
+    "sky_orchards:coal_sapling",
+    "sky_orchards:copper_sapling",
+    "sky_orchards:iron_sapling",
+    "sky_orchards:gold_sapling",
+    "sky_orchards:diamond_sapling"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:oak_sapling",
+    "minecraft:dirt"
+  ],
+  "result": {
+    "id": "sky_orchards:dirt_sapling",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BRB",
+    "RSR",
+    "BRB"
+  ],
+  "key": {
+    "B": "sky_orchards:petrified_amber",
+    "R": "sky_orchards:sand_resin",
+    "S": "sky_orchards:petrified_sapling"
+  },
+  "result": {
+    "id": "sky_orchards:coal_sapling",
+    "count": 1
+  }
+}

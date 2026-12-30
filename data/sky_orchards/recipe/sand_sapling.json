@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ARA",
+    "RSR",
+    "ARA"
+  ],
+  "key": {
+    "A": "sky_orchards:gravel_acorn",
+    "R": "sky_orchards:gravel_resin",
+    "S": "sky_orchards:gravel_sapling"
+  },
+  "result": {
+    "id": "sky_orchards:sand_sapling",
+    "count": 1
+  }
+}

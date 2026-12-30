@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ARA",
+    "RRR",
+    "ARA"
+  ],
+  "key": {
+    "A": "sky_orchards:petrified_acorn",
+    "R": "sky_orchards:petrified_resin"
+  },
+  "result": {
+    "id": "sky_orchards:petrified_amber",
+    "count": 1
+  }
+}

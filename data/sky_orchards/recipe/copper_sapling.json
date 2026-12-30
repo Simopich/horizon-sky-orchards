@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ARA",
+    "RSR",
+    "ARA"
+  ],
+  "key": {
+    "A": "sky_orchards:coal_acorn",
+    "R": "sky_orchards:clay_resin",
+    "S": "sky_orchards:coal_sapling"
+  },
+  "result": {
+    "id": "sky_orchards:copper_sapling",
+    "count": 1
+  }
+}

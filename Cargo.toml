@@ -1,0 +1,12 @@
+[package]
+name = "sky_orchards"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Clean-room SkyFactory 4-style resource trees for Horizon Skyblock: 10 tiers from Dirt to Diamond with saplings, leaves, acorns, resin, amber, in-world growth, and bone meal support."
+
+[package.metadata.horizon]
+sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

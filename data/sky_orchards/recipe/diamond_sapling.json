@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCB",
+    "CSC",
+    "BCB"
+  ],
+  "key": {
+    "B": "sky_orchards:gold_amber",
+    "C": "sky_orchards:coal_amber",
+    "S": "sky_orchards:gold_sapling"
+  },
+  "result": {
+    "id": "sky_orchards:diamond_sapling",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCB",
+    "CSC",
+    "BCB"
+  ],
+  "key": {
+    "B": "sky_orchards:copper_amber",
+    "C": "sky_orchards:clay_amber",
+    "S": "sky_orchards:copper_sapling"
+  },
+  "result": {
+    "id": "sky_orchards:iron_sapling",
+    "count": 1
+  }
+}

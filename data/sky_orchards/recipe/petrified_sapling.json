@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ARA",
+    "RSR",
+    "ARA"
+  ],
+  "key": {
+    "A": "sky_orchards:dirt_acorn",
+    "R": "sky_orchards:dirt_resin",
+    "S": "sky_orchards:dirt_sapling"
+  },
+  "result": {
+    "id": "sky_orchards:petrified_sapling",
+    "count": 1
+  }
+}
