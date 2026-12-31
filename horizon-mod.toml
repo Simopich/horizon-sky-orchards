@@ -1,6 +1,6 @@
 id = "sky_orchards"
 name = "Sky Orchards"
-version = "0.1.0"
+version = "0.1.1"
 description = "Clean-room SkyFactory 4-style resource trees for Horizon Skyblock: 10 tiers (Dirt, Petrified, Clay, Gravel, Sand, Coal, Copper, Iron, Gold, Diamond) with saplings, leaves, acorns, resin, amber, compact in-world tree growth, and bone meal support."
 authors = ["Simopich"]
 license = "MIT"
@@ -9,5 +9,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "19ed38d781ec50da7a9326ed61430e905404a1fd3e698e8f3debea8b04ea5bdff5046128a9b190e7b0e9dd7ee9b336231e02065764230a2855c9ab8ff299c5e9"
+sha512 = "dcc919e180d7de9559bff919c1e26fb54513f1f176c10fea45b3616771c9ddb8f22d622e0f2fe28c89d003f5b9f94db30004ff0700afa2a053bda89769ddd837"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

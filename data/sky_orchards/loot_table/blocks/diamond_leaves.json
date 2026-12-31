@@ -7,10 +7,11 @@
         {
           "type": "minecraft:item",
           "name": "sky_orchards:diamond_acorn",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_count",
+              "type": "minecraft:set_count",
               "count": {
+                "type": "minecraft:uniform",
                 "min": 1,
                 "max": 2
               }
@@ -18,12 +19,10 @@
           ]
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.45
-        }
-      ]
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.45
+      }
     },
     {
       "rolls": 1,
@@ -33,12 +32,10 @@
           "name": "sky_orchards:diamond_resin"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.4
-        }
-      ]
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.4
+      }
     },
     {
       "rolls": 1,
@@ -48,12 +45,10 @@
           "name": "sky_orchards:diamond_sapling"
         }
       ],
-      "conditions": [
-        {
-          "condition": "minecraft:random_chance",
-          "chance": 0.12
-        }
-      ]
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.12
+      }
     }
   ]
 }
